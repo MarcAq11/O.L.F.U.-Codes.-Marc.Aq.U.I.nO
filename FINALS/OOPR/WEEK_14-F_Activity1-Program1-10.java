@@ -44,7 +44,7 @@ class InputHelper {
         this.scanner = scanner;
     }
 
-    /** Reads a whole number in [min, max]; re-prompts until valid. */
+    
     int readInt(String prompt, int min, int max) {
         while (true) {
             System.out.print(prompt);
@@ -79,6 +79,7 @@ abstract class LabProgram {
     }
 }
 
+//Program 1
 class ExamScoreStatistics extends LabProgram {
     private static final int PASSING_SCORE = 75;
     private int[] scores;
@@ -158,6 +159,7 @@ class ExamScoreStatistics extends LabProgram {
     }
 }
 
+//Program 2
 class StoreStockReorderReport extends LabProgram {
     private final String[] names = {"Notebook", "Pen", "Folder", "USB"};
     private final int[] stock = new int[4];
@@ -193,6 +195,7 @@ class StoreStockReorderReport extends LabProgram {
     }
 }
 
+//Program 3
 class BranchSalesMatrix extends LabProgram {
     private static final int BRANCHES = 3;
     private static final int DAYS = 5;
@@ -252,6 +255,7 @@ class BranchSalesMatrix extends LabProgram {
     }
 }
 
+//Program 4
 class ClassroomSeatBooking extends LabProgram {
     private static final int ROWS = 4;
     private static final int COLS = 5;
@@ -333,6 +337,7 @@ class ClassroomSeatBooking extends LabProgram {
     }
 }
 
+//Program 5
 class TemperatureMonitoring extends LabProgram {
     private static final int SENSORS = 3;
     private static final int PERIODS = 4;
@@ -397,6 +402,7 @@ class TemperatureMonitoring extends LabProgram {
     }
 }
 
+//Program 6
 class ShoppingCartCheckout extends LabProgram {
     private final String[] names = {"USB", "Notebook", "Pen", "Folder"};
     private final int[] prices = {350, 200, 20, 15};
@@ -545,6 +551,7 @@ class ShoppingCartCheckout extends LabProgram {
     }
 }
 
+//Program 7
 class WarehouseStockTransfers extends LabProgram {
     private static final int WAREHOUSES = 3;
     private static final int PRODUCTS = 4;
@@ -663,6 +670,7 @@ class WarehouseStockTransfers extends LabProgram {
     }
 }
 
+//Program 8
 class StudentPerformanceAnalyzer extends LabProgram {
     private static final int SUBJECTS = 4;
 
@@ -760,6 +768,7 @@ class StudentPerformanceAnalyzer extends LabProgram {
     }
 }
 
+//Program 9
 class ConsecutiveTheaterReservations extends LabProgram {
     private static final int ROWS = 5;
     private static final int COLS = 8;
@@ -869,6 +878,7 @@ class ConsecutiveTheaterReservations extends LabProgram {
     }
 }
 
+//Program 10
 class WeeklyInventoryLostSales extends LabProgram {
     private static final int PRODUCTS = 3;
     private static final int DAYS = 7;
